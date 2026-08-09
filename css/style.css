@@ -1,0 +1,305 @@
+/* 
+=========================================
+========== Global Variables & Resets ====
+=========================================
+*/
+
+:root {
+    --clr-white: hsl(0, 0%, 100%);
+    --clr-black: hsl(0, 0%, 0%);
+    --clr-something: hsl(256, 26%, 20%);
+    --clr-orange: hsl(19, 98%, 53%);
+    --clr-orange-hover: hsl(13, 100%, 50%);
+    --clr-red: #8b0000;
+
+    --ff-headings: 'Fraunces', serif;
+    --ff-body: 'Poppins', sans-serif;
+
+    --transition: all 0.3s ease-in-out;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: var(--ff-body);
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: var(--clr-white);
+    color: var(--clr-black);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--ff-headings);
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Responsive visibility */
+.desk {
+    display: block;
+}
+
+.mob {
+    display: none;
+}
+
+/* 
+=========================================
+========== Navigation ===================
+=========================================
+*/
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    position: relative;
+    z-index: 100;
+}
+
+.mobs {
+    display: none;
+}
+
+.mob-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.pages {
+    display: flex;
+    gap: 2rem;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.links img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.nav-link {
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.nav-link:hover {
+    color: var(--clr-orange);
+}
+
+.mob-menu.tran {
+    transform: none;
+}
+
+/* 
+=========================================
+========== Border animation utilities ===
+=========================================
+*/
+
+/* 
+=========================================
+========== Footer =======================
+=========================================
+*/
+
+footer {
+    padding: 4rem 2rem;
+    background: var(--clr-something);
+    color: var(--clr-white);
+}
+
+footer .content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+footer .h2s {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+}
+
+footer .contact,
+footer .work {
+    position: relative;
+    padding: 1.5rem 2rem;
+    min-width: 200px;
+}
+
+footer .contact h2,
+footer .work h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+footer .contact p {
+    opacity: 0.85;
+    font-size: 0.95rem;
+}
+
+footer .before-contact,
+footer .before-work {
+    position: absolute;
+    inset: 0;
+    background: var(--clr-white);
+    transform: scale(0);
+    transition: transform 0.3s ease;
+    z-index: 0;
+}
+
+footer .contact-h2,
+footer .work-h2 {
+    position: relative;
+    z-index: 1;
+    transition: color 0.3s ease;
+}
+
+footer .contact .border,
+footer .work .border {
+    position: absolute;
+    background: var(--clr-orange);
+    transition: transform 0.3s ease;
+    z-index: 2;
+}
+
+footer .border-top { top: 0; left: 0; width: 100%; height: 3px; transform: scaleX(0); transform-origin: left; }
+footer .border-right { top: 0; right: 0; width: 3px; height: 100%; transform: scaleY(0); transform-origin: top; }
+footer .border-bottom { bottom: 0; left: 0; width: 100%; height: 3px; transform: scaleX(0); transform-origin: right; }
+footer .border-left { top: 0; left: 0; width: 3px; height: 100%; transform: scaleY(0); transform-origin: bottom; }
+
+footer .border-top.border-scaled,
+footer .border-bottom.border-scaled { transform: scaleX(1); }
+footer .border-right.border-scaled,
+footer .border-left.border-scaled { transform: scaleY(1); }
+
+footer .media {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+footer .media-link {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+footer .media-link:hover {
+    transform: scale(1.15);
+}
+
+footer .media-link.upwork {
+    filter: brightness(0) invert(1);
+}
+
+@media (max-width: 768px) {
+    .desk {
+        display: none !important;
+    }
+
+    .mob {
+        display: block;
+    }
+
+    .mobs {
+        display: block;
+        cursor: pointer;
+        z-index: 101;
+    }
+
+    .mobs img {
+        width: 28px;
+        height: 28px;
+    }
+
+    nav {
+        justify-content: flex-end;
+    }
+
+    .mob-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 70%;
+        max-width: 320px;
+        height: 100vh;
+        background: var(--clr-white);
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 5rem 2rem 2rem;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        transform: translateX(100%);
+        transition: transform 0.4s ease;
+        gap: 2rem;
+    }
+
+    .mob-menu.active {
+        transform: translateX(0);
+    }
+
+    .mob-menu .pages {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    footer .h2s {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}

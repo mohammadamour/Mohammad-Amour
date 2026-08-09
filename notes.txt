@@ -1,0 +1,36 @@
+fixes:
+change main image
+change main text
+change bar
+change text of about me section
+fix the button in the about sectino
+change the imagein the about section
+fix footer: Done
+Make each project card consistent: same image ratio, same card height.
+
+
+
+additions:
+add void to recent projects
+add carpusm to recent projects
+add both of these to portoflio
+Use a single accent color for buttons and links.
+Use readable fonts and proper line-height (1.5 or 1.6).
+One about section: 2–3 sentences focused on what you do, who you help, and your main stack.
+Put project title under the image, and show just 2 icons if needed: live site and GitHub.
+
+
+Deletion:
+Remove any extra unused icons or social links unless they’re essential.
+Hide desktop-only elements and make mobile images appear correctly.
+Don’t create multiple navigation systems for desktop/mobile if one will do.
+
+
+
+
+
+DONE:
+Don’t add a “filter by category” dropdown unless the portfolio page actually has enough projects and categories
+Avoid too many hover effects; a simple overlay or border is enough.
+delete unnecessary projects in the main personal page
+delete unnecessary projects

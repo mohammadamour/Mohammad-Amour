@@ -1,0 +1,363 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mohammad Altayb — Full-Stack Developer building modern, responsive web and mobile experiences." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/home.css" />
+
+    <title>Personal Website | Mohammad Altayb</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav aria-label="Main navigation">
+        <a href="#" class="nav-brand">Mohammad Altayb</a>
+
+        <button class="menu-toggle mob" aria-label="Open menu" aria-expanded="false">
+          <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon-close hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+
+        <div class="nav-links">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+
+          <div class="nav-social">
+            <a href="https://github.com/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="nav-social-link" aria-label="GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://www.frontendmentor.io/profile/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="nav-social-link" aria-label="Frontend Mentor">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </a>
+            <a href="https://www.upwork.com/freelancers/~0187cb071eb6feeade" target="_blank" rel="noreferrer noopener" class="nav-social-link" aria-label="Upwork">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14C14.928 5.018 13.5 8.338 13.043 10.041c-.384 1.504-1.317 3.009-2.414 3.009-.576 0-.899-.539-1.005-1.006l-1.658-7.003H5.025l2.563 10.828c.268 1.131.268 2.277 0 3.408C7.325 21.609 6.368 22.5 5.025 22.5c-.576 0-1.152-.288-1.44-.864L0 10.808h3.744l1.152 4.86c.288.864.864 1.44 1.728 1.44.864 0 1.584-.576 1.872-1.44l1.152-4.86h3.744l-.576 2.448c.576.864 1.584 1.44 2.736 1.44 2.016 0 3.744-1.584 4.032-3.6.144-.864-.144-1.728-.72-2.304-.576-.576-1.44-.864-2.304-.864z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <div class="container-width">
+          <div class="hero__inner">
+            <div class="hero__content">
+              <div class="status-badge">
+                <span class="status-badge__dot" aria-hidden="true"></span>
+                Available for work
+              </div>
+
+              <h1 class="hero__title">Mohammad Altayb</h1>
+              <p class="hero__role">Full-Stack Developer</p>
+              <p class="hero__desc">
+                From stunning landing pages to interactive web apps, I build modern,
+                responsive experiences. Let my expertise in Laravel, Flutter, and
+                JavaScript bring your ideas to life.
+              </p>
+
+              <div class="hero__actions">
+                <a href="#projects" class="btn btn-primary">View projects</a>
+                <a href="https://github.com/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="btn btn-secondary">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <div class="hero__visual">
+              <img
+                src="images/other pictures/new img4.png"
+                alt="Portrait of Mohammad Altayb"
+                class="hero__image"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-label="About">
+        <div class="container-width">
+          <div class="about__inner">
+            <div class="about__image-wrap">
+              <img
+                src="images/other pictures/me-red.jpg"
+                alt="Mohammad working on development"
+                class="about__image desk"
+              />
+            </div>
+
+            <div class="about__content">
+              <span class="section-label">About</span>
+              <h2 class="about__heading">About me</h2>
+              <div class="about__desc">
+                <p>
+                  Hi, I'm Mohammad. I'm a dedicated full-stack developer who builds
+                  beautiful web and mobile experiences.
+                </p>
+                <p>
+                  My portfolio showcases landing pages and interactive websites built
+                  with clean, maintainable code.
+                </p>
+                <p>
+                  I deliver high-quality work on time and enjoy working with clients
+                  from around the world.
+                </p>
+              </div>
+
+              <div class="about__stack">
+                <span class="tag tag--dark">Laravel</span>
+                <span class="tag tag--dark">Flutter</span>
+                <span class="tag tag--dark">JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-label="Recent projects">
+        <div class="container-width">
+          <header class="projects__header">
+            <span class="section-label">Work</span>
+            <h2 class="projects__title">Recent projects</h2>
+          </header>
+
+          <div class="projects__grid">
+            <article class="project-card">
+              <div class="project-card__preview">
+                <img
+                  src="images/landing pages designs/desktop preview desgins/marketing agency.jpg"
+                  alt="Marketing agency landing page preview"
+                  loading="lazy"
+                />
+                <div class="project-card__overlay">
+                  <a href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/MOHAMMADsvioan/Agency-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Agency landing page</h3>
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
+                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/Agency-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__preview">
+                <img
+                  src="images/landing pages designs/desktop preview desgins/space.jpg"
+                  alt="Space tourism website preview"
+                  loading="lazy"
+                />
+                <div class="project-card__overlay">
+                  <a href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/MOHAMMADsvioan/space-tourism-website" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Space tourism website</h3>
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener">Live site</a>
+                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/space-tourism-website" target="_blank" rel="noreferrer noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__preview">
+                <img
+                  src="images/landing pages designs/desktop preview desgins/manage landing page.jpg"
+                  alt="Manage landing page preview"
+                  loading="lazy"
+                />
+                <div class="project-card__overlay">
+                  <a href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/MOHAMMADsvioan/manage-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Manage landing page</h3>
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
+                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/manage-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__preview">
+                <img
+                  src="images/landing pages designs/desktop preview desgins/real estate agency.jpg"
+                  alt="Real estate landing page preview"
+                  loading="lazy"
+                />
+                <div class="project-card__overlay">
+                  <a href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/MOHAMMADsvioan/Dwelling-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Dwelling landing page</h3>
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
+                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/Dwelling-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-card__preview">
+                <img
+                  src="images/landing pages designs/desktop preview desgins/sunnyside landing page.jpg"
+                  alt="Sunnyside landing page preview"
+                  loading="lazy"
+                />
+                <div class="project-card__overlay">
+                  <a href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
+                      <polyline points="15 3 21 3 21 9"/>
+                      <line x1="10" y1="14" x2="21" y2="3"/>
+                    </svg>
+                  </a>
+                  <a href="https://github.com/MOHAMMADsvioan/sunnyside-agency-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-card__body">
+                <h3 class="project-card__title">Sunnyside landing page</h3>
+                <div class="project-card__tags">
+                  <span class="tag">HTML</span>
+                  <span class="tag">CSS</span>
+                  <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-card__actions">
+                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
+                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/sunnyside-agency-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-social">
+          <a href="https://github.com/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://www.upwork.com/freelancers/~0187cb071eb6feeade" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="Upwork">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14C14.928 5.018 13.5 8.338 13.043 10.041c-.384 1.504-1.317 3.009-2.414 3.009-.576 0-.899-.539-1.005-1.006l-1.658-7.003H5.025l2.563 10.828c.268 1.131.268 2.277 0 3.408C7.325 21.609 6.368 22.5 5.025 22.5c-.576 0-1.152-.288-1.44-.864L0 10.808h3.744l1.152 4.86c.288.864.864 1.44 1.728 1.44.864 0 1.584-.576 1.872-1.44l1.152-4.86h3.744l-.576 2.448c.576.864 1.584 1.44 2.736 1.44 2.016 0 3.744-1.584 4.032-3.6.144-.864-.144-1.728-.72-2.304-.576-.576-1.44-.864-2.304-.864z"/>
+            </svg>
+          </a>
+          <a href="https://www.frontendmentor.io/profile/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="Frontend Mentor">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Mohammad Altayb. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
