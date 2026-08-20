@@ -241,6 +241,11 @@ button {
     height: 18px;
 }
 
+/* In your CSS file (e.g., style.css) or within a <style> tag in your HTML header */
+.nav-social-link img {
+  filter: grayscale(100%); /* Makes the image completely black and white */
+}
+
 .menu-toggle {
     display: none;
     align-items: center;
