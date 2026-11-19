@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu();
     initHeaderScroll();
-    initActiveNav();
+    initWorkAccordion();
 });
 
 function initMobileMenu() {
@@ -18,14 +18,13 @@ function initMobileMenu() {
         toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
         iconMenu?.classList.toggle('hidden', open);
         iconClose?.classList.toggle('hidden', !open);
-        document.body.style.overflow = open ? 'hidden' : '';
     };
 
     toggle.addEventListener('click', () => {
         setMenuOpen(!navLinks.classList.contains('active'));
     });
 
-    navLinks.querySelectorAll('.nav-link').forEach((link) => {
+    navLinks.querySelectorAll('a').forEach((link) => {
         link.addEventListener('click', () => setMenuOpen(false));
     });
 }
@@ -35,31 +34,41 @@ function initHeaderScroll() {
     if (!header) return;
 
     const onScroll = () => {
-        header.classList.toggle('scrolled', window.scrollY > 10);
+        header.classList.toggle('scrolled', window.scrollY > 15);
     };
 
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
 }
 
-function initActiveNav() {
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+function initWorkAccordion() {
+    const items = document.querySelectorAll('.work-item');
+    if (!items.length) return;
 
-    if (!sections.length || !navLinks.length) return;
+    items.forEach((item) => {
+        const trigger = item.querySelector('.work-item__trigger');
+        const symbol = item.querySelector('.work-item__symbol');
 
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (!entry.isIntersecting) return;
-                const id = entry.target.id;
-                navLinks.forEach((link) => {
-                    link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-                });
+        if (!trigger) return;
+
+        trigger.addEventListener('click', () => {
+            const isOpen = item.classList.contains('is-open');
+
+            // Close all items
+            items.forEach((other) => {
+                other.classList.remove('is-open');
+                const otherTrigger = other.querySelector('.work-item__trigger');
+                const otherSymbol = other.querySelector('.work-item__symbol');
+                if (otherTrigger) otherTrigger.setAttribute('aria-expanded', 'false');
+                if (otherSymbol) otherSymbol.textContent = '+';
             });
-        },
-        { rootMargin: '-40% 0px -55% 0px', threshold: 0 }
-    );
 
-    sections.forEach((section) => observer.observe(section));
+            // If it wasn't open, open it
+            if (!isOpen) {
+                item.classList.add('is-open');
+                trigger.setAttribute('aria-expanded', 'true');
+                if (symbol) symbol.textContent = '−';
+            }
+        });
+    });
 }

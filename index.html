@@ -1,370 +1,487 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Mohammad Altayb — Full-Stack Developer building modern, responsive web and mobile experiences." />
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohammad Altayb — Full-stack web and mobile products, built from the database up and taken all the way to launch." />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
-    <link rel="stylesheet" href="css/common.css" />
-    <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/home.css" />
 
-    <title>Personal Website | Mohammad Altayb</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <nav aria-label="Main navigation">
-        <a href="#" class="nav-brand">Mohammad Altayb</a>
+  <title>Mohammad Altayb — Full-Stack Developer</title>
+</head>
+<body>
 
-        <button class="menu-toggle mob" aria-label="Open menu" aria-expanded="false">
-          <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7"/>
-            <line x1="4" y1="12" x2="20" y2="12"/>
-            <line x1="4" y1="17" x2="20" y2="17"/>
-          </svg>
-          <svg class="icon-close hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-            <line x1="6" y1="6" x2="18" y2="18"/>
-            <line x1="18" y1="6" x2="6" y2="18"/>
-          </svg>
-        </button>
+  <!-- ── Header ── -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="nav-brand">Mohammad Altayb</a>
 
-        <div class="nav-links">
-          <a href="#about" class="nav-link">About</a>
-          <a href="#projects" class="nav-link">Projects</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+        <svg class="icon-close hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"/>
+          <line x1="18" y1="6" x2="6" y2="18"/>
+        </svg>
+      </button>
 
-          <div class="nav-social">
-            <a href="https://github.com/mohammadamour" target="_blank" rel="noreferrer noopener" class="nav-social-link" aria-label="GitHub">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-              </svg>
-            </a>
-            
-            <a href="https://mostaql.com/u/Mohammad_Amour" target="_blank" rel="noreferrer noopener" class="nav-social-link" aria-label="Upwork">
-              <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14C14.928 5.018 13.5 8.338 13.043 10.041c-.384 1.504-1.317 3.009-2.414 3.009-.576 0-.899-.539-1.005-1.006l-1.658-7.003H5.025l2.563 10.828c.268 1.131.268 2.277 0 3.408C7.325 21.609 6.368 22.5 5.025 22.5c-.576 0-1.152-.288-1.44-.864L0 10.808h3.744l1.152 4.86c.288.864.864 1.44 1.728 1.44.864 0 1.584-.576 1.872-1.44l1.152-4.86h3.744l-.576 2.448c.576.864 1.584 1.44 2.736 1.44 2.016 0 3.744-1.584 4.032-3.6.144-.864-.144-1.728-.72-2.304-.576-.576-1.44-.864-2.304-.864z"/>
-              </svg> -->
-              <img src="images/other pictures/mostaql.png" alt="Mostaql logo" width="20" height="20" />
-            </a>
-          </div>
-        </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
       </nav>
-    </header>
 
-    <main>
-      <section class="hero" aria-label="Introduction">
-        <div class="container-width">
-          <div class="hero__inner">
-            <div class="hero__content">
-              <div class="status-badge">
-                <span class="status-badge__dot" aria-hidden="true"></span>
-                Available for work
-              </div>
+      <span class="status-indicator">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open for projects
+      </span>
+    </div>
+  </header>
 
-              <h1 class="hero__title">Mohammad Altayb</h1>
-              <!-- <p class="hero__role">Full-Stack Developer</p> -->
-              <p class="hero__desc">
-                Software Engineer specializing in full-stack web applications and cross-platform mobile systems.
-              </p>
+  <main>
+    <!-- ── Hero ── -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container-width">
+        <h1 class="hero__headline">
+          Mohammad<br />Altayb<span class="accent-char">.</span>
+        </h1>
 
-              <div class="hero__actions">
-                <a href="#projects" class="btn btn-primary">View projects</a>
-                <a href="https://github.com/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="btn btn-secondary">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                  </svg>
-                  GitHub
-                </a>
-              </div>
-            </div>
+        <div class="hero__overview">
+          <p class="hero__statement">
+            Full-stack web and mobile products, built from the database up and taken all the way to launch.
+          </p>
 
-            <div class="hero__visual">
-              <img
-                src="images/other pictures/new img4.png"
-                alt="Portrait of Mohammad Altayb"
-                class="hero__image"
-              />
-            </div>
-          </div>
+          <dl class="hero__meta">
+            <dt>Based in</dt>
+            <dd>Jordan, working with clients anywhere</dd>
+
+            <dt>Builds with</dt>
+            <dd>Laravel, Next.js, React, Flutter</dd>
+
+            <dt>Good fit</dt>
+            <dd>Small businesses and startups that need a real system, not a template</dd>
+          </dl>
         </div>
-      </section>
-
-      <section class="about" id="about" aria-label="About">
-        <div class="container-width">
-          <div class="about__inner">
-            <div class="about__image-wrap">
-              <img
-                src="images/other pictures/me-red.jpg"
-                alt="Mohammad working on development"
-                class="about__image desk"
-              />
-            </div>
-
-            <div class="about__content">
-              <span class="section-label">About</span>
-              <h2 class="about__heading">About me</h2>
-              <div class="about__desc">
-                <p>
-                  I design and ship full-stack web and mobile applications focused on performance, 
-                  clean architecture, and seamless user experiences.
-                </p>
-                <p>
-                  My core stack centers on Laravel for robust backend systems, 
-                  Flutter for native mobile deployment, and modern front-end tooling.
-                </p>
-                <p>
-                  I take projects from core API design and database modeling straight through to production release.
-                </p>
-              </div>
-
-              <div class="about__stack">
-                <!-- Primary Stack & Backend -->
-                <span class="tag tag--dark">Laravel</span>
-                <span class="tag tag--dark">PHP</span>
-                <span class="tag tag--dark">MySQL</span>
-                <span class="tag tag--dark">REST APIs</span>
-
-                <!-- Mobile -->
-                <span class="tag tag--dark">Flutter</span>
-                <span class="tag tag--dark">Dart</span>
-
-                <!-- Frontend -->
-                <span class="tag tag--dark">JavaScript</span>
-                <span class="tag tag--dark">HTML5/CSS3</span>
-                <span class="tag tag--dark">Bootstrap</span>
-
-                <!-- Core & Design -->
-                <span class="tag tag--dark">Git</span>
-                <span class="tag tag--dark">C++</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="projects" id="projects" aria-label="Recent projects">
-        <div class="container-width">
-          <header class="projects__header">
-            <span class="section-label">Work</span>
-            <h2 class="projects__title">Recent projects</h2>
-          </header>
-
-          <div class="projects__grid">
-            <article class="project-card">
-              <div class="project-card__preview">
-                <img
-                  src="images/landing pages designs/desktop preview desgins/marketing agency.jpg"
-                  alt="Marketing agency landing page preview"
-                  loading="lazy"
-                />
-                <div class="project-card__overlay">
-                  <a href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/MOHAMMADsvioan/Agency-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <h3 class="project-card__title">Agency landing page</h3>
-                <div class="project-card__tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                </div>
-                <div class="project-card__actions">
-                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
-                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/Agency-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__preview">
-                <img
-                  src="images/landing pages designs/desktop preview desgins/space.jpg"
-                  alt="Space tourism website preview"
-                  loading="lazy"
-                />
-                <div class="project-card__overlay">
-                  <a href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/MOHAMMADsvioan/space-tourism-website" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <h3 class="project-card__title">Space tourism website</h3>
-                <div class="project-card__tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                </div>
-                <div class="project-card__actions">
-                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener">Live site</a>
-                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/space-tourism-website" target="_blank" rel="noreferrer noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__preview">
-                <img
-                  src="images/landing pages designs/desktop preview desgins/manage landing page.jpg"
-                  alt="Manage landing page preview"
-                  loading="lazy"
-                />
-                <div class="project-card__overlay">
-                  <a href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/MOHAMMADsvioan/manage-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <h3 class="project-card__title">Manage landing page</h3>
-                <div class="project-card__tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                </div>
-                <div class="project-card__actions">
-                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
-                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/manage-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__preview">
-                <img
-                  src="images/landing pages designs/desktop preview desgins/real estate agency.jpg"
-                  alt="Real estate landing page preview"
-                  loading="lazy"
-                />
-                <div class="project-card__overlay">
-                  <a href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/MOHAMMADsvioan/Dwelling-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <h3 class="project-card__title">Dwelling landing page</h3>
-                <div class="project-card__tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                </div>
-                <div class="project-card__actions">
-                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
-                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/Dwelling-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-card__preview">
-                <img
-                  src="images/landing pages designs/desktop preview desgins/sunnyside landing page.jpg"
-                  alt="Sunnyside landing page preview"
-                  loading="lazy"
-                />
-                <div class="project-card__overlay">
-                  <a href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View live site">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-                      <polyline points="15 3 21 3 21 9"/>
-                      <line x1="10" y1="14" x2="21" y2="3"/>
-                    </svg>
-                  </a>
-                  <a href="https://github.com/MOHAMMADsvioan/sunnyside-agency-landing-page" target="_blank" rel="noreferrer noopener" class="project-card__overlay-link" aria-label="View source code">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="project-card__body">
-                <h3 class="project-card__title">Sunnyside landing page</h3>
-                <div class="project-card__tags">
-                  <span class="tag">HTML</span>
-                  <span class="tag">CSS</span>
-                  <span class="tag">JavaScript</span>
-                </div>
-                <div class="project-card__actions">
-                  <a class="btn btn-accent" href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener">Live site</a>
-                  <a class="btn btn-secondary" href="https://github.com/MOHAMMADsvioan/sunnyside-agency-landing-page" target="_blank" rel="noreferrer noopener">GitHub</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <div class="footer-social">
-          <a href="https://github.com/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="GitHub">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-            </svg>
-          </a>
-          <a href="https://www.upwork.com/freelancers/~0187cb071eb6feeade" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="Upwork">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14C14.928 5.018 13.5 8.338 13.043 10.041c-.384 1.504-1.317 3.009-2.414 3.009-.576 0-.899-.539-1.005-1.006l-1.658-7.003H5.025l2.563 10.828c.268 1.131.268 2.277 0 3.408C7.325 21.609 6.368 22.5 5.025 22.5c-.576 0-1.152-.288-1.44-.864L0 10.808h3.744l1.152 4.86c.288.864.864 1.44 1.728 1.44.864 0 1.584-.576 1.872-1.44l1.152-4.86h3.744l-.576 2.448c.576.864 1.584 1.44 2.736 1.44 2.016 0 3.744-1.584 4.032-3.6.144-.864-.144-1.728-.72-2.304-.576-.576-1.44-.864-2.304-.864z"/>
-            </svg>
-          </a>
-          <a href="https://www.frontendmentor.io/profile/MOHAMMADsvioan" target="_blank" rel="noreferrer noopener" class="footer-social-link" aria-label="Frontend Mentor">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-              <path d="M2 17l10 5 10-5"/>
-              <path d="M2 12l10 5 10-5"/>
-            </svg>
-          </a>
-        </div>
-        <p class="footer-copy">&copy; 2026 Mohammad Altayb. All rights reserved.</p>
       </div>
-    </footer>
+    </section>
 
-    <script src="js/script.js"></script>
-  </body>
+    <!-- ── Selected Work ── -->
+    <section class="work-section" id="work" aria-label="Selected work">
+      <div class="container-width">
+        <div class="work-section__header">
+          <h2 class="work-section__title">Selected work</h2>
+          <p class="work-section__desc">
+            Four platforms. One has real users and live traffic. The other three are practice builds, and I label them that way.
+          </p>
+        </div>
+
+        <div class="work-accordion">
+
+          <!-- 1. Molakhasat (Default Open) -->
+          <article class="work-item is-open">
+            <h3>
+              <button class="work-item__trigger" aria-expanded="true">
+                <span class="work-item__title">Molakhasat</span>
+                <span class="work-item__meta">
+                  <span>Live product</span>
+                  <span class="work-item__symbol" aria-hidden="true">−</span>
+                </span>
+              </button>
+            </h3>
+            <div class="work-item__drawer">
+              <div class="work-item__drawer-inner">
+                <div class="work-item__content">
+                  <div class="work-item__overview">
+                    <p class="work-item__blurb">
+                      An Arabic, mobile-first hub where university students find course summaries, quizzes and past exams in one place instead of hunting through WhatsApp groups. Built for Jadara University and already used by real students.
+                    </p>
+                    <div class="work-item__subheading">What I built</div>
+                    <ul class="work-item__points">
+                      <li>Quiz engine running on pre-generated JSON quizzes</li>
+                      <li>Resource upload pipeline, PDF viewer and bookmarks</li>
+                      <li>Admin resource manager for adding and organising course material</li>
+                      <li>Postgres schema with authentication on Supabase</li>
+                      <li>Arabic, right-to-left interface designed for phones, where about 90 percent of visits come from</li>
+                    </ul>
+                  </div>
+
+                  <div class="work-item__details">
+                    <div class="work-item__metrics">
+                      <div class="metric-row">
+                        <span class="metric-num">214</span>
+                        <span class="metric-label">visitors in one week, 603 page views (Vercel Analytics, mid-November 2026)</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">~130</span>
+                        <span class="metric-label">resources across about 20 courses</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">25k</span>
+                        <span class="metric-label">lines of code, built and run solo</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">1</span>
+                        <span class="metric-label">professor who adopted it as a class project</span>
+                      </div>
+                    </div>
+
+                    <div class="work-item__stack-wrap">
+                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__stack-list">
+                        <span class="stack-tag">Next.js</span>
+                        <span class="stack-tag">React</span>
+                        <span class="stack-tag">Tailwind</span>
+                        <span class="stack-tag">Supabase</span>
+                        <span class="stack-tag">Vercel</span>
+                      </div>
+                    </div>
+
+                    <a class="link-u work-item__link" href="https://molakhasat.me" target="_blank" rel="noreferrer noopener">
+                      Visit molakhasat.me &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Lumon -->
+          <article class="work-item">
+            <h3>
+              <button class="work-item__trigger" aria-expanded="false">
+                <span class="work-item__title">Lumon</span>
+                <span class="work-item__meta">
+                  <span>Practice build</span>
+                  <span class="work-item__symbol" aria-hidden="true">+</span>
+                </span>
+              </button>
+            </h3>
+            <div class="work-item__drawer">
+              <div class="work-item__drawer-inner">
+                <div class="work-item__content">
+                  <div class="work-item__overview">
+                    <p class="work-item__blurb">
+                      A full-stack e-commerce platform modelled on Bagisto: a storefront with a persistent cart and an admin panel for managing the catalogue.
+                    </p>
+                    <div class="work-item__subheading">What I built</div>
+                    <ul class="work-item__points">
+                      <li>Laravel backend with a MySQL schema and a JSON API</li>
+                      <li>React and TypeScript storefront served through Inertia.js</li>
+                      <li>Cart state in Zustand, synced to a cart endpoint with optimistic updates</li>
+                      <li>Admin product form with categories, image upload and server-side validation</li>
+                    </ul>
+                  </div>
+
+                  <div class="work-item__details">
+                    <div class="work-item__stack-wrap">
+                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__stack-list">
+                        <span class="stack-tag">Laravel</span>
+                        <span class="stack-tag">MySQL</span>
+                        <span class="stack-tag">Inertia.js</span>
+                        <span class="stack-tag">React</span>
+                        <span class="stack-tag">TypeScript</span>
+                        <span class="stack-tag">Zustand</span>
+                      </div>
+                    </div>
+
+                    <a class="link-u work-item__link" href="https://lumon-rho.vercel.app/" target="_blank" rel="noreferrer noopener">
+                      View live demo &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Dwelling -->
+          <article class="work-item">
+            <h3>
+              <button class="work-item__trigger" aria-expanded="false">
+                <span class="work-item__title">Dwelling</span>
+                <span class="work-item__meta">
+                  <span>Practice build</span>
+                  <span class="work-item__symbol" aria-hidden="true">+</span>
+                </span>
+              </button>
+            </h3>
+            <div class="work-item__drawer">
+              <div class="work-item__drawer-inner">
+                <div class="work-item__content">
+                  <div class="work-item__overview">
+                    <p class="work-item__blurb">
+                      A modern full-stack real estate platform connecting buyers, renters, and property agents with interactive tour scheduling and multi-criteria search.
+                    </p>
+                    <div class="work-item__subheading">What I built</div>
+                    <ul class="work-item__points">
+                      <li>Node.js &amp; Express REST API strictly typed with TypeScript for reliable server execution</li>
+                      <li>Cloud PostgreSQL on Supabase managed via Prisma ORM for relational queries</li>
+                      <li>Property tour scheduling engine supporting both in-person visits and virtual walkthroughs</li>
+                      <li>Secure JWT authentication separating regular buyer accounts from licensed real estate agents</li>
+                    </ul>
+                  </div>
+
+                  <div class="work-item__details">
+                    <div class="work-item__stack-wrap">
+                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__stack-list">
+                        <span class="stack-tag">Node.js</span>
+                        <span class="stack-tag">Express</span>
+                        <span class="stack-tag">TypeScript</span>
+                        <span class="stack-tag">PostgreSQL</span>
+                        <span class="stack-tag">Prisma</span>
+                        <span class="stack-tag">Vercel</span>
+                      </div>
+                    </div>
+
+                    <a class="link-u work-item__link" href="https://dwelling-git-main-mohammad-e79c.vercel.app/" target="_blank" rel="noreferrer noopener">
+                      View live demo &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Motora -->
+          <article class="work-item">
+            <h3>
+              <button class="work-item__trigger" aria-expanded="false">
+                <span class="work-item__title">Motora</span>
+                <span class="work-item__meta">
+                  <span>Practice build</span>
+                  <span class="work-item__symbol" aria-hidden="true">+</span>
+                </span>
+              </button>
+            </h3>
+            <div class="work-item__drawer">
+              <div class="work-item__drawer-inner">
+                <div class="work-item__content">
+                  <div class="work-item__overview">
+                    <p class="work-item__blurb">
+                      A full-stack automotive marketplace for buying and selling cars, built to handle complex relational filtering and dynamic client-side interactions.
+                    </p>
+                    <div class="work-item__subheading">What I built</div>
+                    <ul class="work-item__points">
+                      <li>Laravel backend managing vehicle listing lifecycles, authentication, and role authorization</li>
+                      <li>Multi-criteria filter engine handling price ranges, mileage, make, and vehicle condition</li>
+                      <li>Dynamic AJAX-based favorites/wishlist system operating seamlessly without page refreshes</li>
+                      <li>Complete media pipeline with image optimization, photo uploads, and listing CRUD</li>
+                    </ul>
+                  </div>
+
+                  <div class="work-item__details">
+                    <div class="work-item__stack-wrap">
+                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__stack-list">
+                        <span class="stack-tag">Laravel</span>
+                        <span class="stack-tag">PHP</span>
+                        <span class="stack-tag">MySQL</span>
+                        <span class="stack-tag">JavaScript</span>
+                        <span class="stack-tag">HTML5/CSS3</span>
+                        <span class="stack-tag">Vercel</span>
+                      </div>
+                    </div>
+
+                    <a class="link-u work-item__link" href="https://motora-eight.vercel.app/" target="_blank" rel="noreferrer noopener">
+                      View live demo &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Services ── -->
+    <section class="services-section" id="services" aria-label="Services">
+      <div class="container-width">
+        <h2 class="services-section__title">What I can build for you</h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3 class="service-card__title">Web apps and platforms</h3>
+            <p class="service-card__desc">
+              Stores, marketplaces, booking systems, dashboards and internal tools. Laravel or Next.js, with a database designed around how your business actually works.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">Mobile apps</h3>
+            <p class="service-card__desc">
+              Cross-platform apps in Flutter that ship to Android and iOS from one codebase, connected to a backend I build alongside it.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">APIs and databases</h3>
+            <p class="service-card__desc">
+              Clean REST APIs, authentication and data models that stay readable as the product grows, so the next developer is not afraid to touch them.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3 class="service-card__title">Launch and upkeep</h3>
+            <p class="service-card__desc">
+              Deployment, analytics and fixes after release. I stay close to a product once it has real users, because that is where the useful feedback starts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Early Archive Strip ── -->
+    <section class="archive-section" aria-label="Early projects archive">
+      <div class="container-width">
+        <div class="archive-wrap">
+          <div class="archive-meta">
+            <div class="archive-meta__label">Where it started</div>
+            <p class="archive-meta__desc">Early front-end builds in HTML, CSS and JavaScript.</p>
+          </div>
+
+          <p class="archive-stream">
+            <a class="archive-item" href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener">Agency landing page</a><span class="archive-divider">/</span>
+            <a class="archive-item" href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener">Space tourism website</a><span class="archive-divider">/</span>
+            <a class="archive-item" href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener">Manage landing page</a><span class="archive-divider">/</span>
+            <a class="archive-item" href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener">Dwelling landing page</a><span class="archive-divider">/</span>
+            <a class="archive-item" href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener">Sunnyside landing page</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Process ── -->
+    <section class="process-section" id="process" aria-label="Development process">
+      <div class="container-width">
+        <h2 class="process-section__title">How a project runs</h2>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-step__num">01</div>
+            <h3 class="process-step__title">Scope</h3>
+            <p class="process-step__desc">
+              We agree on who the product is for, what it must do on day one, and what can wait.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">02</div>
+            <h3 class="process-step__title">Model the data</h3>
+            <p class="process-step__desc">
+              I design the database and the API first, since every screen depends on them.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">03</div>
+            <h3 class="process-step__title">Build in the open</h3>
+            <p class="process-step__desc">
+              You get working versions to click through at each step, not a reveal at the end.
+            </p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step__num">04</div>
+            <h3 class="process-step__title">Ship and support</h3>
+            <p class="process-step__desc">
+              I deploy it, watch how people use it, and fix what real usage turns up.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Tools ── -->
+    <section class="tools-section" aria-label="Technologies and tools">
+      <div class="container-width">
+        <h2 class="tools-section__title">Tools</h2>
+
+        <div class="tools-grid">
+          <div class="tool-group">
+            <div class="tool-group__label">Backend</div>
+            <div class="tool-group__items">
+              <span>PHP</span>
+              <span>Laravel</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+              <span>Supabase</span>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <div class="tool-group__label">Frontend</div>
+            <div class="tool-group__items">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Tailwind</span>
+              <span>Inertia.js</span>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <div class="tool-group__label">Mobile</div>
+            <div class="tool-group__items">
+              <span>Flutter</span>
+              <span>Dart</span>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <div class="tool-group__label">Everyday</div>
+            <div class="tool-group__items">
+              <span>JavaScript</span>
+              <span>HTML5 &amp; CSS3</span>
+              <span>Git</span>
+              <span>Vercel</span>
+              <span>C++</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Contact (Dark Contrast Section) ── -->
+  <footer class="contact-section" id="contact">
+    <div class="container-width">
+      <div class="contact-label">Contact</div>
+      <h2 class="contact-heading">
+        Have something<br />to build<span class="accent-char">?</span>
+      </h2>
+
+      <div class="contact-body">
+        <p class="contact-desc">
+          Tell me what you are making and who it is for. I will reply with questions and a rough scope.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:mohammadalamoor96@gmail.com">mohammadalamoor96@gmail.com</a>
+          <a href="https://github.com/mohammadamour" target="_blank" rel="noreferrer noopener">github.com/mohammadamour</a>
+          <a href="https://mostaql.com/u/Mohammad_Amour" target="_blank" rel="noreferrer noopener">mostaql.com/u/Mohammad_Amour</a>
+        </div>
+      </div>
+
+      <div class="contact-footer">
+        <span>&copy; 2026 Mohammad Altayb</span>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
 </html>
