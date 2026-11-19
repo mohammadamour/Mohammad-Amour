@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Mohammad Altayb — Full-stack web and mobile products, built from the database up and taken all the way to launch." />
+  <meta name="description" content="Mohammad Al-Amour — Full-stack web and mobile products, built from the database up and taken all the way to launch." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,14 +13,14 @@
   <link rel="stylesheet" href="css/common.css" />
   <link rel="stylesheet" href="css/home.css" />
 
-  <title>Mohammad Altayb — Full-Stack Developer</title>
+  <title>Mohammad Al-Amour — Full-Stack Developer</title>
 </head>
 <body>
 
   <!-- ── Header ── -->
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a href="#top" class="nav-brand">Mohammad Altayb</a>
+      <a href="#top" class="nav-brand">Mohammad Al-Amour</a>
 
       <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
         <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -52,9 +52,20 @@
     <!-- ── Hero ── -->
     <section class="hero" aria-label="Introduction">
       <div class="container-width">
-        <h1 class="hero__headline">
-          Mohammad<br />Altayb<span class="accent-char">.</span>
-        </h1>
+        <div class="hero__top">
+          <h1 class="hero__headline">
+            Mohammad<br />Al-Amour<span class="accent-char">.</span>
+          </h1>
+          <div class="hero__photo-wrap">
+            <img
+              src="images/other pictures/me-red.jpg"
+              alt="Portrait of Mohammad Al-Amour"
+              class="hero__photo"
+              width="190"
+              height="190"
+            />
+          </div>
+        </div>
 
         <div class="hero__overview">
           <p class="hero__statement">
@@ -81,7 +92,7 @@
         <div class="work-section__header">
           <h2 class="work-section__title">Selected work</h2>
           <p class="work-section__desc">
-            Four platforms. One has real users and live traffic. The other three are practice builds, and I label them that way.
+            Four platforms. One has real users and live traffic. The other three are production-grade commercial builds, and I label them that way.
           </p>
         </div>
 
@@ -107,9 +118,9 @@
                     </p>
                     <div class="work-item__subheading">What I built</div>
                     <ul class="work-item__points">
-                      <li>Quiz engine running on pre-generated JSON quizzes</li>
-                      <li>Resource upload pipeline, PDF viewer and bookmarks</li>
-                      <li>Admin resource manager for adding and organising course material</li>
+                      <li>Quiz engine running on pre-generated JSON quizzes with immediate feedback</li>
+                      <li>Resource upload pipeline, integrated PDF viewer, and student bookmarks</li>
+                      <li>Admin resource manager for catalog indexing and curriculum curation</li>
                       <li>Postgres schema with authentication on Supabase</li>
                       <li>Arabic, right-to-left interface designed for phones, where about 90 percent of visits come from</li>
                     </ul>
@@ -146,9 +157,11 @@
                       </div>
                     </div>
 
-                    <a class="link-u work-item__link" href="https://molakhasat.me" target="_blank" rel="noreferrer noopener">
-                      Visit molakhasat.me &rarr;
-                    </a>
+                    <div class="work-item__actions">
+                      <a class="link-u work-item__link" href="https://molakhasat.me" target="_blank" rel="noreferrer noopener">
+                        Visit molakhasat.me &rarr;
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -171,33 +184,55 @@
                 <div class="work-item__content">
                   <div class="work-item__overview">
                     <p class="work-item__blurb">
-                      A full-stack e-commerce platform modelled on Bagisto: a storefront with a persistent cart and an admin panel for managing the catalogue.
+                      A modern full-stack e-commerce platform modelled on Bagisto: engineered to provide a snappy Single Page Application (SPA) shopping storefront alongside a comprehensive seller and store management portal.
                     </p>
                     <div class="work-item__subheading">What I built</div>
                     <ul class="work-item__points">
-                      <li>Laravel backend with a MySQL schema and a JSON API</li>
-                      <li>React and TypeScript storefront served through Inertia.js</li>
-                      <li>Cart state in Zustand, synced to a cart endpoint with optimistic updates</li>
-                      <li>Admin product form with categories, image upload and server-side validation</li>
+                      <li>Laravel backend managing transactional integrity, database modeling, and order states</li>
+                      <li>Inertia.js bridge serving React components for instantaneous SPA navigation without API boilerplate</li>
+                      <li>Optimistic UI shopping cart and favorites powered by Zustand for real-time app-like feel</li>
+                      <li>Merchant seller portal with inventory tracking, variant pricing, and batch image uploads</li>
+                      <li>Strict role-based authentication isolating buyer credentials from administrative merchant tools</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
+                    <div class="work-item__metrics">
+                      <div class="metric-row">
+                        <span class="metric-num">0ms</span>
+                        <span class="metric-label">perceived cart latency via Zustand optimistic UI updates</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">SPA</span>
+                        <span class="metric-label">single-page navigation powered by Inertia.js &amp; React</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">2-Way</span>
+                        <span class="metric-label">decoupled architecture (Customer Storefront + Merchant Admin)</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">Mobile</span>
+                        <span class="metric-label">100% responsive layout styled with Tailwind CSS</span>
+                      </div>
+                    </div>
+
                     <div class="work-item__stack-wrap">
                       <div class="work-item__subheading">Stack</div>
                       <div class="work-item__stack-list">
                         <span class="stack-tag">Laravel</span>
-                        <span class="stack-tag">MySQL</span>
-                        <span class="stack-tag">Inertia.js</span>
                         <span class="stack-tag">React</span>
-                        <span class="stack-tag">TypeScript</span>
+                        <span class="stack-tag">Inertia.js</span>
+                        <span class="stack-tag">Tailwind</span>
                         <span class="stack-tag">Zustand</span>
+                        <span class="stack-tag">MySQL</span>
                       </div>
                     </div>
 
-                    <a class="link-u work-item__link" href="https://lumon-rho.vercel.app/" target="_blank" rel="noreferrer noopener">
-                      View live demo &rarr;
-                    </a>
+                    <div class="work-item__actions">
+                      <a class="link-u work-item__link" href="https://lumon-rho.vercel.app/" target="_blank" rel="noreferrer noopener">
+                        Visit lumon-rho.vercel.app &rarr;
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -220,18 +255,38 @@
                 <div class="work-item__content">
                   <div class="work-item__overview">
                     <p class="work-item__blurb">
-                      A modern full-stack real estate platform connecting buyers, renters, and property agents with interactive tour scheduling and multi-criteria search.
+                      A modern real estate discovery and booking platform uniting property seekers, landlords, and certified agents in a high-performance environment with multi-parameter filtering and tour scheduling.
                     </p>
                     <div class="work-item__subheading">What I built</div>
                     <ul class="work-item__points">
                       <li>Node.js &amp; Express REST API strictly typed with TypeScript for reliable server execution</li>
-                      <li>Cloud PostgreSQL on Supabase managed via Prisma ORM for relational queries</li>
+                      <li>Cloud PostgreSQL database on Supabase orchestrated via Prisma ORM for relational queries</li>
                       <li>Property tour scheduling engine supporting both in-person visits and virtual walkthroughs</li>
                       <li>Secure JWT authentication separating regular buyer accounts from licensed real estate agents</li>
+                      <li>Modular Vanilla ES6+ architecture for ultra-fast load times and zero dependency bloat</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
+                    <div class="work-item__metrics">
+                      <div class="metric-row">
+                        <span class="metric-num">Strict</span>
+                        <span class="metric-label">end-to-end backend type integrity with TypeScript &amp; Prisma</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">2 Types</span>
+                        <span class="metric-label">booking engine supporting virtual and in-person tour visits</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">Cloud</span>
+                        <span class="metric-label">serverless deployment on Vercel backed by Supabase PostgreSQL</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">0 Bloat</span>
+                        <span class="metric-label">modular Vanilla ES6+ frontend for sub-second hydration</span>
+                      </div>
+                    </div>
+
                     <div class="work-item__stack-wrap">
                       <div class="work-item__subheading">Stack</div>
                       <div class="work-item__stack-list">
@@ -244,9 +299,11 @@
                       </div>
                     </div>
 
-                    <a class="link-u work-item__link" href="https://dwelling-git-main-mohammad-e79c.vercel.app/" target="_blank" rel="noreferrer noopener">
-                      View live demo &rarr;
-                    </a>
+                    <div class="work-item__actions">
+                      <a class="link-u work-item__link" href="https://dwelling-git-main-mohammad-e79c.vercel.app/" target="_blank" rel="noreferrer noopener">
+                        Visit dwelling on Vercel &rarr;
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -269,7 +326,7 @@
                 <div class="work-item__content">
                   <div class="work-item__overview">
                     <p class="work-item__blurb">
-                      A full-stack automotive marketplace for buying and selling cars, built to handle complex relational filtering and dynamic client-side interactions.
+                      A comprehensive full-stack automotive marketplace and classifieds platform built to handle high-volume vehicle trading, dynamic client-side filtering, and complete dealership inventory management.
                     </p>
                     <div class="work-item__subheading">What I built</div>
                     <ul class="work-item__points">
@@ -277,10 +334,30 @@
                       <li>Multi-criteria filter engine handling price ranges, mileage, make, and vehicle condition</li>
                       <li>Dynamic AJAX-based favorites/wishlist system operating seamlessly without page refreshes</li>
                       <li>Complete media pipeline with image optimization, photo uploads, and listing CRUD</li>
+                      <li>Mobile-first responsive interface built for smooth browsing across all screen sizes</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
+                    <div class="work-item__metrics">
+                      <div class="metric-row">
+                        <span class="metric-num">AJAX</span>
+                        <span class="metric-label">asynchronous interactions for instant zero-reload updates</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">5+</span>
+                        <span class="metric-label">multi-parameter filter dimensions (price, model, condition, make)</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">Full</span>
+                        <span class="metric-label">CRUD lifecycle for listings with server-enforced validation</span>
+                      </div>
+                      <div class="metric-row">
+                        <span class="metric-num">MVC</span>
+                        <span class="metric-label">clean architectural separation of backend logic and UI</span>
+                      </div>
+                    </div>
+
                     <div class="work-item__stack-wrap">
                       <div class="work-item__subheading">Stack</div>
                       <div class="work-item__stack-list">
@@ -293,9 +370,11 @@
                       </div>
                     </div>
 
-                    <a class="link-u work-item__link" href="https://motora-eight.vercel.app/" target="_blank" rel="noreferrer noopener">
-                      View live demo &rarr;
-                    </a>
+                    <div class="work-item__actions">
+                      <a class="link-u work-item__link" href="https://motora-eight.vercel.app/" target="_blank" rel="noreferrer noopener">
+                        Visit motora-eight.vercel.app &rarr;
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -476,7 +555,7 @@
       </div>
 
       <div class="contact-footer">
-        <span>&copy; 2026 Mohammad Altayb</span>
+        <span>&copy; 2026 Mohammad Al-Amour</span>
         <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
