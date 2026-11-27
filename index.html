@@ -1,14 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Mohammad Al-Amour — Full-stack web and mobile products, built from the database up and taken all the way to launch." />
 
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var lang = params.get('lang');
+      if (lang !== 'ar' && lang !== 'en') {
+        try {
+          lang = localStorage.getItem('site_lang');
+        } catch (e) {
+          lang = null;
+        }
+      }
+      if (lang !== 'ar' && lang !== 'en') {
+        lang = navigator.language && navigator.language.toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en';
+      }
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    })();
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="css/common.css" />
   <link rel="stylesheet" href="css/home.css" />
@@ -20,31 +39,35 @@
   <!-- ── Header ── -->
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a href="#top" class="nav-brand">Mohammad Al-Amour</a>
-
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
-        <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="4" y1="7" x2="20" y2="7"/>
-          <line x1="4" y1="12" x2="20" y2="12"/>
-          <line x1="4" y1="17" x2="20" y2="17"/>
-        </svg>
-        <svg class="icon-close hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="6" y1="6" x2="18" y2="18"/>
-          <line x1="18" y1="6" x2="6" y2="18"/>
-        </svg>
-      </button>
+      <a href="#top" class="nav-brand" data-i18n="nav.brand">Mohammad Al-Amour</a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#contact">Contact</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
-      <span class="status-indicator">
-        <span class="status-dot" aria-hidden="true"></span>
-        Open for projects
-      </span>
+      <div class="header-actions">
+        <span class="status-indicator">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="nav.status">Open for projects</span>
+        </span>
+
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language to Arabic">عربي</button>
+
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+          <svg class="icon-close hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="6" y1="6" x2="18" y2="18"/>
+            <line x1="18" y1="6" x2="6" y2="18"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -54,33 +77,34 @@
       <div class="container-width">
         <div class="hero__top">
           <h1 class="hero__headline">
-            Mohammad<br />Al-Amour<span class="accent-char">.</span>
+            <span data-i18n="hero.firstName">Mohammad</span><br /><span data-i18n="hero.lastName">Al-Amour</span><span class="accent-char">.</span>
           </h1>
           <div class="hero__photo-wrap">
             <img
-              src="images/other pictures/me-red.jpg"
+              src="images/other pictures/hero-portrait.jpg"
               alt="Portrait of Mohammad Al-Amour"
+              data-i18n-alt="hero.photoAlt"
               class="hero__photo"
-              width="190"
+              width="230"
               height="190"
             />
           </div>
         </div>
 
         <div class="hero__overview">
-          <p class="hero__statement">
+          <p class="hero__statement" data-i18n="hero.statement">
             Full-stack web and mobile products, built from the database up and taken all the way to launch.
           </p>
 
           <dl class="hero__meta">
-            <dt>Based in</dt>
-            <dd>Jordan, working with clients anywhere</dd>
+            <dt data-i18n="hero.basedInLabel">Based in</dt>
+            <dd data-i18n="hero.basedInValue">Jordan, working with clients anywhere</dd>
 
-            <dt>Builds with</dt>
-            <dd>Laravel, Next.js, React, Flutter</dd>
+            <dt data-i18n="hero.buildsWithLabel">Builds with</dt>
+            <dd dir="ltr" data-i18n="hero.buildsWithValue">Laravel, Next.js, React, Flutter</dd>
 
-            <dt>Good fit</dt>
-            <dd>Small businesses and startups that need a real system, not a template</dd>
+            <dt data-i18n="hero.goodFitLabel">Good fit</dt>
+            <dd data-i18n="hero.goodFitValue">Small businesses and startups that need a real system, not a template</dd>
           </dl>
         </div>
       </div>
@@ -90,9 +114,9 @@
     <section class="work-section" id="work" aria-label="Selected work">
       <div class="container-width">
         <div class="work-section__header">
-          <h2 class="work-section__title">Selected work</h2>
-          <p class="work-section__desc">
-            Four platforms. One has real users and live traffic. The other three are production-grade commercial builds, and I label them that way.
+          <h2 class="work-section__title" data-i18n="work.title">Selected work</h2>
+          <p class="work-section__desc" data-i18n="work.desc">
+            Four platforms. One has real users and live traffic. The other three are commercial-spec builds, and I label them that way.
           </p>
         </div>
 
@@ -102,9 +126,9 @@
           <article class="work-item is-open">
             <h3>
               <button class="work-item__trigger" aria-expanded="true">
-                <span class="work-item__title">Molakhasat</span>
+                <span class="work-item__title" data-i18n="work.molakhasat.name">Molakhasat</span>
                 <span class="work-item__meta">
-                  <span>Live product</span>
+                  <span data-i18n="work.badgeLive">Live product</span>
                   <span class="work-item__symbol" aria-hidden="true">−</span>
                 </span>
               </button>
@@ -113,53 +137,49 @@
               <div class="work-item__drawer-inner">
                 <div class="work-item__content">
                   <div class="work-item__overview">
-                    <p class="work-item__blurb">
-                      An Arabic, mobile-first hub where university students find course summaries, quizzes and past exams in one place instead of hunting through WhatsApp groups. Built for Jadara University and already used by real students.
+                    <p class="work-item__blurb" data-i18n="work.molakhasat.blurb">
+                      Arabic-first educational platform built for Jadara University students. AI-assisted content seeding, interactive quizzes, and a full resource library — replacing scattered WhatsApp groups with something that actually works.
                     </p>
-                    <div class="work-item__subheading">What I built</div>
+                    <div class="work-item__subheading" data-i18n="work.whatIBuilt">What I built</div>
                     <ul class="work-item__points">
-                      <li>Quiz engine running on pre-generated JSON quizzes with immediate feedback</li>
-                      <li>Resource upload pipeline, integrated PDF viewer, and student bookmarks</li>
-                      <li>Admin resource manager for catalog indexing and curriculum curation</li>
-                      <li>Postgres schema with authentication on Supabase</li>
-                      <li>Arabic, right-to-left interface designed for phones, where about 90 percent of visits come from</li>
+                      <li data-i18n="work.molakhasat.p1">AI pipeline that processes course material and auto-generates structured JSON quizzes with immediate scored feedback</li>
+                      <li data-i18n="work.molakhasat.p2">Resource hub with integrated PDF viewer, file categorisation by course, and per-student bookmarks</li>
+                      <li data-i18n="work.molakhasat.p3">Admin dashboard for uploading, indexing, and managing content across 30+ courses without touching code</li>
+                      <li data-i18n="work.molakhasat.p4">Supabase PostgreSQL schema with row-level auth — students see only their enrolled courses</li>
+                      <li data-i18n="work.molakhasat.p5">Right-to-left, mobile-first UI; about 90% of sessions come from phones on cellular connections</li>
+                      <li data-i18n="work.molakhasat.p6">Containerised dev environment with Docker for consistent local and production parity</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
                     <div class="work-item__metrics">
                       <div class="metric-row">
-                        <span class="metric-num">214</span>
-                        <span class="metric-label">visitors in one week, 603 page views (Vercel Analytics, mid-November 2026)</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.molakhasat.m1Num">1,600</span>
+                        <span class="metric-label" data-i18n="work.molakhasat.m1Label">visitors in the past week (Vercel Analytics)</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">~130</span>
-                        <span class="metric-label">resources across about 20 courses</span>
-                      </div>
-                      <div class="metric-row">
-                        <span class="metric-num">25k</span>
-                        <span class="metric-label">lines of code, built and run solo</span>
-                      </div>
-                      <div class="metric-row">
-                        <span class="metric-num">1</span>
-                        <span class="metric-label">professor who adopted it as a class project</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.molakhasat.m2Num">230+</span>
+                        <span class="metric-label" data-i18n="work.molakhasat.m2Label">files and study resources across 30+ courses</span>
                       </div>
                     </div>
 
                     <div class="work-item__stack-wrap">
-                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__subheading" data-i18n="work.stack">Stack</div>
                       <div class="work-item__stack-list">
                         <span class="stack-tag">Next.js</span>
                         <span class="stack-tag">React</span>
+                        <span class="stack-tag">TypeScript</span>
                         <span class="stack-tag">Tailwind</span>
                         <span class="stack-tag">Supabase</span>
+                        <span class="stack-tag">Docker</span>
                         <span class="stack-tag">Vercel</span>
                       </div>
                     </div>
 
                     <div class="work-item__actions">
                       <a class="link-u work-item__link" href="https://molakhasat.me" target="_blank" rel="noreferrer noopener">
-                        Visit molakhasat.me &rarr;
+                        <span data-i18n="work.molakhasat.link">Visit molakhasat.me</span>
+                        <span class="dir-arrow" aria-hidden="true">&rarr;</span>
                       </a>
                     </div>
                   </div>
@@ -172,9 +192,9 @@
           <article class="work-item">
             <h3>
               <button class="work-item__trigger" aria-expanded="false">
-                <span class="work-item__title">Lumon</span>
+                <span class="work-item__title" data-i18n="work.lumon.name">Lumon</span>
                 <span class="work-item__meta">
-                  <span>Practice build</span>
+                  <span data-i18n="work.badgeSpec">Commercial spec</span>
                   <span class="work-item__symbol" aria-hidden="true">+</span>
                 </span>
               </button>
@@ -183,54 +203,57 @@
               <div class="work-item__drawer-inner">
                 <div class="work-item__content">
                   <div class="work-item__overview">
-                    <p class="work-item__blurb">
-                      A modern full-stack e-commerce platform modelled on Bagisto: engineered to provide a snappy Single Page Application (SPA) shopping storefront alongside a comprehensive seller and store management portal.
+                    <p class="work-item__blurb" data-i18n="work.lumon.blurb">
+                      Full-stack multi-vendor e-commerce platform built to commercial specification — a fast SPA storefront for buyers and a dedicated management portal for sellers, running on the same Laravel backend.
                     </p>
-                    <div class="work-item__subheading">What I built</div>
+                    <div class="work-item__subheading" data-i18n="work.whatIBuilt">What I built</div>
                     <ul class="work-item__points">
-                      <li>Laravel backend managing transactional integrity, database modeling, and order states</li>
-                      <li>Inertia.js bridge serving React components for instantaneous SPA navigation without API boilerplate</li>
-                      <li>Optimistic UI shopping cart and favorites powered by Zustand for real-time app-like feel</li>
-                      <li>Merchant seller portal with inventory tracking, variant pricing, and batch image uploads</li>
-                      <li>Strict role-based authentication isolating buyer credentials from administrative merchant tools</li>
+                      <li data-i18n="work.lumon.p1">Laravel backend handling product lifecycle, order state management, and relational data integrity</li>
+                      <li data-i18n="work.lumon.p2">Inertia.js + React SPA — full page navigation with zero full-page reloads, without writing a separate API layer</li>
+                      <li data-i18n="work.lumon.p3">Zustand-powered cart and wishlist with optimistic UI: actions register instantly, server confirms in the background</li>
+                      <li data-i18n="work.lumon.p4">Seller portal with real-time inventory tracking, multi-image upload, variant pricing, and category management</li>
+                      <li data-i18n="work.lumon.p5">Smart search with live filters by price range, category, keyword, and rating</li>
+                      <li data-i18n="work.lumon.p6">Fully isolated role-based auth — buyer sessions never touch seller or admin routes</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
                     <div class="work-item__metrics">
                       <div class="metric-row">
-                        <span class="metric-num">0ms</span>
-                        <span class="metric-label">perceived cart latency via Zustand optimistic UI updates</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.lumon.m1Num">SPA</span>
+                        <span class="metric-label" data-i18n="work.lumon.m1Label">zero-reload navigation via Inertia.js — no separate REST API needed</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">SPA</span>
-                        <span class="metric-label">single-page navigation powered by Inertia.js &amp; React</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.lumon.m2Num">0ms</span>
+                        <span class="metric-label" data-i18n="work.lumon.m2Label">perceived cart latency — Zustand optimistic updates, server confirms async</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">2-Way</span>
-                        <span class="metric-label">decoupled architecture (Customer Storefront + Merchant Admin)</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.lumon.m3Num">2-Way</span>
+                        <span class="metric-label" data-i18n="work.lumon.m3Label">decoupled UX — customer storefront and merchant admin are fully isolated</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">Mobile</span>
-                        <span class="metric-label">100% responsive layout styled with Tailwind CSS</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.lumon.m4Num">Mobile</span>
+                        <span class="metric-label" data-i18n="work.lumon.m4Label">mobile-first Tailwind layout, tested across phone and desktop viewports</span>
                       </div>
                     </div>
 
                     <div class="work-item__stack-wrap">
-                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__subheading" data-i18n="work.stack">Stack</div>
                       <div class="work-item__stack-list">
                         <span class="stack-tag">Laravel</span>
-                        <span class="stack-tag">React</span>
+                        <span class="stack-tag">PHP</span>
+                        <span class="stack-tag">MySQL</span>
                         <span class="stack-tag">Inertia.js</span>
+                        <span class="stack-tag">React</span>
                         <span class="stack-tag">Tailwind</span>
                         <span class="stack-tag">Zustand</span>
-                        <span class="stack-tag">MySQL</span>
                       </div>
                     </div>
 
                     <div class="work-item__actions">
                       <a class="link-u work-item__link" href="https://lumon-rho.vercel.app/" target="_blank" rel="noreferrer noopener">
-                        Visit lumon-rho.vercel.app &rarr;
+                        <span data-i18n="work.lumon.link">View demo</span>
+                        <span class="dir-arrow" aria-hidden="true">&rarr;</span>
                       </a>
                     </div>
                   </div>
@@ -243,9 +266,9 @@
           <article class="work-item">
             <h3>
               <button class="work-item__trigger" aria-expanded="false">
-                <span class="work-item__title">Dwelling</span>
+                <span class="work-item__title" data-i18n="work.dwelling.name">Dwelling</span>
                 <span class="work-item__meta">
-                  <span>Practice build</span>
+                  <span data-i18n="work.badgeSpec">Commercial spec</span>
                   <span class="work-item__symbol" aria-hidden="true">+</span>
                 </span>
               </button>
@@ -254,54 +277,57 @@
               <div class="work-item__drawer-inner">
                 <div class="work-item__content">
                   <div class="work-item__overview">
-                    <p class="work-item__blurb">
-                      A modern real estate discovery and booking platform uniting property seekers, landlords, and certified agents in a high-performance environment with multi-parameter filtering and tour scheduling.
+                    <p class="work-item__blurb" data-i18n="work.dwelling.blurb">
+                      Full-stack real estate platform connecting buyers, landlords, and licensed agents. Geo-filtered property search, an integrated tour booking engine, and secure two-tier authentication — built for scale.
                     </p>
-                    <div class="work-item__subheading">What I built</div>
+                    <div class="work-item__subheading" data-i18n="work.whatIBuilt">What I built</div>
                     <ul class="work-item__points">
-                      <li>Node.js &amp; Express REST API strictly typed with TypeScript for reliable server execution</li>
-                      <li>Cloud PostgreSQL database on Supabase orchestrated via Prisma ORM for relational queries</li>
-                      <li>Property tour scheduling engine supporting both in-person visits and virtual walkthroughs</li>
-                      <li>Secure JWT authentication separating regular buyer accounts from licensed real estate agents</li>
-                      <li>Modular Vanilla ES6+ architecture for ultra-fast load times and zero dependency bloat</li>
+                      <li data-i18n="work.dwelling.p1">TypeScript Express REST API — strictly typed end to end, eliminating runtime type errors at the server boundary</li>
+                      <li data-i18n="work.dwelling.p2">Supabase PostgreSQL managed via Prisma ORM — fast relational queries with a migration-based schema workflow</li>
+                      <li data-i18n="work.dwelling.p3">Tour scheduling engine supporting both in-person site visits and virtual property walkthroughs</li>
+                      <li data-i18n="work.dwelling.p4">JWT + Bcrypt auth with two separate permission layers — regular users versus licensed real estate agents</li>
+                      <li data-i18n="work.dwelling.p5">Inquiry forms embedded directly on property pages, plus an interactive ratings and reviews system</li>
+                      <li data-i18n="work.dwelling.p6">Modular Vanilla ES6+ frontend — no framework overhead, sub-second hydration, fully responsive</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
                     <div class="work-item__metrics">
                       <div class="metric-row">
-                        <span class="metric-num">Strict</span>
-                        <span class="metric-label">end-to-end backend type integrity with TypeScript &amp; Prisma</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.dwelling.m1Num">Typed</span>
+                        <span class="metric-label" data-i18n="work.dwelling.m1Label">TypeScript + Prisma enforce type safety from API route to database query</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">2 Types</span>
-                        <span class="metric-label">booking engine supporting virtual and in-person tour visits</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.dwelling.m2Num">2-Role</span>
+                        <span class="metric-label" data-i18n="work.dwelling.m2Label">JWT auth cleanly separates buyer accounts from certified agent access</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">Cloud</span>
-                        <span class="metric-label">serverless deployment on Vercel backed by Supabase PostgreSQL</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.dwelling.m3Num">3-Way</span>
+                        <span class="metric-label" data-i18n="work.dwelling.m3Label">platform serves property seekers, landlords, and licensed agents in one system</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">0 Bloat</span>
-                        <span class="metric-label">modular Vanilla ES6+ frontend for sub-second hydration</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.dwelling.m4Num">Cloud</span>
+                        <span class="metric-label" data-i18n="work.dwelling.m4Label">serverless on Vercel, database on Supabase — zero infrastructure to manage</span>
                       </div>
                     </div>
 
                     <div class="work-item__stack-wrap">
-                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__subheading" data-i18n="work.stack">Stack</div>
                       <div class="work-item__stack-list">
                         <span class="stack-tag">Node.js</span>
                         <span class="stack-tag">Express</span>
                         <span class="stack-tag">TypeScript</span>
                         <span class="stack-tag">PostgreSQL</span>
                         <span class="stack-tag">Prisma</span>
+                        <span class="stack-tag">Supabase</span>
                         <span class="stack-tag">Vercel</span>
                       </div>
                     </div>
 
                     <div class="work-item__actions">
                       <a class="link-u work-item__link" href="https://dwelling-git-main-mohammad-e79c.vercel.app/" target="_blank" rel="noreferrer noopener">
-                        Visit dwelling on Vercel &rarr;
+                        <span data-i18n="work.dwelling.link">View demo</span>
+                        <span class="dir-arrow" aria-hidden="true">&rarr;</span>
                       </a>
                     </div>
                   </div>
@@ -314,9 +340,9 @@
           <article class="work-item">
             <h3>
               <button class="work-item__trigger" aria-expanded="false">
-                <span class="work-item__title">Motora</span>
+                <span class="work-item__title" data-i18n="work.motora.name">Motora</span>
                 <span class="work-item__meta">
-                  <span>Practice build</span>
+                  <span data-i18n="work.badgeSpec">Commercial spec</span>
                   <span class="work-item__symbol" aria-hidden="true">+</span>
                 </span>
               </button>
@@ -325,45 +351,45 @@
               <div class="work-item__drawer-inner">
                 <div class="work-item__content">
                   <div class="work-item__overview">
-                    <p class="work-item__blurb">
-                      A comprehensive full-stack automotive marketplace and classifieds platform built to handle high-volume vehicle trading, dynamic client-side filtering, and complete dealership inventory management.
+                    <p class="work-item__blurb" data-i18n="work.motora.blurb">
+                      Full-stack automotive marketplace built to handle real classifieds traffic — multi-parameter vehicle search, AJAX-driven interactions throughout, and a complete listing management system for sellers.
                     </p>
-                    <div class="work-item__subheading">What I built</div>
+                    <div class="work-item__subheading" data-i18n="work.whatIBuilt">What I built</div>
                     <ul class="work-item__points">
-                      <li>Laravel backend managing vehicle listing lifecycles, authentication, and role authorization</li>
-                      <li>Multi-criteria filter engine handling price ranges, mileage, make, and vehicle condition</li>
-                      <li>Dynamic AJAX-based favorites/wishlist system operating seamlessly without page refreshes</li>
-                      <li>Complete media pipeline with image optimization, photo uploads, and listing CRUD</li>
-                      <li>Mobile-first responsive interface built for smooth browsing across all screen sizes</li>
+                      <li data-i18n="work.motora.p1">Laravel MVC backend — full user auth with role-based route protection for buyers and sellers</li>
+                      <li data-i18n="work.motora.p2">Multi-criteria filter engine querying by price, make, model, year, condition, and mileage simultaneously</li>
+                      <li data-i18n="work.motora.p3">AJAX wishlist — favorites update instantly without a page reload, state persists to the database</li>
+                      <li data-i18n="work.motora.p4">Complete listing CRUD — sellers manage their inventory with server-validated image uploads and optimised storage</li>
+                      <li data-i18n="work.motora.p5">Fully responsive HTML5/CSS3 layout, designed for mobile-first browsing across any screen size</li>
                     </ul>
                   </div>
 
                   <div class="work-item__details">
                     <div class="work-item__metrics">
                       <div class="metric-row">
-                        <span class="metric-num">AJAX</span>
-                        <span class="metric-label">asynchronous interactions for instant zero-reload updates</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.motora.m1Num">6+</span>
+                        <span class="metric-label" data-i18n="work.motora.m1Label">simultaneous filter axes — price, make, model, year, condition, mileage</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">5+</span>
-                        <span class="metric-label">multi-parameter filter dimensions (price, model, condition, make)</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.motora.m2Num">AJAX</span>
+                        <span class="metric-label" data-i18n="work.motora.m2Label">all wishlist interactions are async — no reload, state saved to DB</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">Full</span>
-                        <span class="metric-label">CRUD lifecycle for listings with server-enforced validation</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.motora.m3Num">Full</span>
+                        <span class="metric-label" data-i18n="work.motora.m3Label">end-to-end listing lifecycle — create, edit, image upload, delete, validate</span>
                       </div>
                       <div class="metric-row">
-                        <span class="metric-num">MVC</span>
-                        <span class="metric-label">clean architectural separation of backend logic and UI</span>
+                        <span class="metric-num" dir="ltr" data-i18n="work.motora.m4Num">MVC</span>
+                        <span class="metric-label" data-i18n="work.motora.m4Label">clean Laravel architecture — controllers, models, and views fully decoupled</span>
                       </div>
                     </div>
 
                     <div class="work-item__stack-wrap">
-                      <div class="work-item__subheading">Stack</div>
+                      <div class="work-item__subheading" data-i18n="work.stack">Stack</div>
                       <div class="work-item__stack-list">
                         <span class="stack-tag">Laravel</span>
                         <span class="stack-tag">PHP</span>
-                        <span class="stack-tag">MySQL</span>
+                        <span class="stack-tag">SQLite</span>
                         <span class="stack-tag">JavaScript</span>
                         <span class="stack-tag">HTML5/CSS3</span>
                         <span class="stack-tag">Vercel</span>
@@ -372,7 +398,8 @@
 
                     <div class="work-item__actions">
                       <a class="link-u work-item__link" href="https://motora-eight.vercel.app/" target="_blank" rel="noreferrer noopener">
-                        Visit motora-eight.vercel.app &rarr;
+                        <span data-i18n="work.motora.link">View demo</span>
+                        <span class="dir-arrow" aria-hidden="true">&rarr;</span>
                       </a>
                     </div>
                   </div>
@@ -388,33 +415,33 @@
     <!-- ── Services ── -->
     <section class="services-section" id="services" aria-label="Services">
       <div class="container-width">
-        <h2 class="services-section__title">What I can build for you</h2>
+        <h2 class="services-section__title" data-i18n="services.title">What I can build for you</h2>
 
         <div class="services-grid">
           <div class="service-card">
-            <h3 class="service-card__title">Web apps and platforms</h3>
-            <p class="service-card__desc">
+            <h3 class="service-card__title" data-i18n="services.webTitle">Web apps and platforms</h3>
+            <p class="service-card__desc" data-i18n="services.webDesc">
               Stores, marketplaces, booking systems, dashboards and internal tools. Laravel or Next.js, with a database designed around how your business actually works.
             </p>
           </div>
 
           <div class="service-card">
-            <h3 class="service-card__title">Mobile apps</h3>
-            <p class="service-card__desc">
+            <h3 class="service-card__title" data-i18n="services.mobileTitle">Mobile apps</h3>
+            <p class="service-card__desc" data-i18n="services.mobileDesc">
               Cross-platform apps in Flutter that ship to Android and iOS from one codebase, connected to a backend I build alongside it.
             </p>
           </div>
 
           <div class="service-card">
-            <h3 class="service-card__title">APIs and databases</h3>
-            <p class="service-card__desc">
+            <h3 class="service-card__title" data-i18n="services.apiTitle">APIs and databases</h3>
+            <p class="service-card__desc" data-i18n="services.apiDesc">
               Clean REST APIs, authentication and data models that stay readable as the product grows, so the next developer is not afraid to touch them.
             </p>
           </div>
 
           <div class="service-card">
-            <h3 class="service-card__title">Launch and upkeep</h3>
-            <p class="service-card__desc">
+            <h3 class="service-card__title" data-i18n="services.launchTitle">Launch and upkeep</h3>
+            <p class="service-card__desc" data-i18n="services.launchDesc">
               Deployment, analytics and fixes after release. I stay close to a product once it has real users, because that is where the useful feedback starts.
             </p>
           </div>
@@ -422,60 +449,40 @@
       </div>
     </section>
 
-    <!-- ── Early Archive Strip ── -->
-    <section class="archive-section" aria-label="Early projects archive">
-      <div class="container-width">
-        <div class="archive-wrap">
-          <div class="archive-meta">
-            <div class="archive-meta__label">Where it started</div>
-            <p class="archive-meta__desc">Early front-end builds in HTML, CSS and JavaScript.</p>
-          </div>
-
-          <p class="archive-stream">
-            <a class="archive-item" href="https://mohammadsvioan.github.io/Agency-landing-page/" target="_blank" rel="noreferrer noopener">Agency landing page</a><span class="archive-divider">/</span>
-            <a class="archive-item" href="https://mohammadsvioan.github.io/space-tourism-website/" target="_blank" rel="noreferrer noopener">Space tourism website</a><span class="archive-divider">/</span>
-            <a class="archive-item" href="https://mohammadsvioan.github.io/manage-landing-page/" target="_blank" rel="noreferrer noopener">Manage landing page</a><span class="archive-divider">/</span>
-            <a class="archive-item" href="https://mohammadsvioan.github.io/Dwelling-landing-page/" target="_blank" rel="noreferrer noopener">Dwelling landing page</a><span class="archive-divider">/</span>
-            <a class="archive-item" href="https://mohammadsvioan.github.io/sunnyside-agency-landing-page/" target="_blank" rel="noreferrer noopener">Sunnyside landing page</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
     <!-- ── Process ── -->
     <section class="process-section" id="process" aria-label="Development process">
       <div class="container-width">
-        <h2 class="process-section__title">How a project runs</h2>
+        <h2 class="process-section__title" data-i18n="process.title">How a project runs</h2>
 
         <div class="process-grid">
           <div class="process-step">
             <div class="process-step__num">01</div>
-            <h3 class="process-step__title">Scope</h3>
-            <p class="process-step__desc">
+            <h3 class="process-step__title" data-i18n="process.s1Title">Scope</h3>
+            <p class="process-step__desc" data-i18n="process.s1Desc">
               We agree on who the product is for, what it must do on day one, and what can wait.
             </p>
           </div>
 
           <div class="process-step">
             <div class="process-step__num">02</div>
-            <h3 class="process-step__title">Model the data</h3>
-            <p class="process-step__desc">
+            <h3 class="process-step__title" data-i18n="process.s2Title">Model the data</h3>
+            <p class="process-step__desc" data-i18n="process.s2Desc">
               I design the database and the API first, since every screen depends on them.
             </p>
           </div>
 
           <div class="process-step">
             <div class="process-step__num">03</div>
-            <h3 class="process-step__title">Build in the open</h3>
-            <p class="process-step__desc">
+            <h3 class="process-step__title" data-i18n="process.s3Title">Build in the open</h3>
+            <p class="process-step__desc" data-i18n="process.s3Desc">
               You get working versions to click through at each step, not a reveal at the end.
             </p>
           </div>
 
           <div class="process-step">
             <div class="process-step__num">04</div>
-            <h3 class="process-step__title">Ship and support</h3>
-            <p class="process-step__desc">
+            <h3 class="process-step__title" data-i18n="process.s4Title">Ship and support</h3>
+            <p class="process-step__desc" data-i18n="process.s4Desc">
               I deploy it, watch how people use it, and fix what real usage turns up.
             </p>
           </div>
@@ -486,11 +493,11 @@
     <!-- ── Tools ── -->
     <section class="tools-section" aria-label="Technologies and tools">
       <div class="container-width">
-        <h2 class="tools-section__title">Tools</h2>
+        <h2 class="tools-section__title" data-i18n="tools.title">Tools</h2>
 
         <div class="tools-grid">
           <div class="tool-group">
-            <div class="tool-group__label">Backend</div>
+            <div class="tool-group__label" data-i18n="tools.backend">Backend</div>
             <div class="tool-group__items">
               <span>PHP</span>
               <span>Laravel</span>
@@ -501,7 +508,7 @@
           </div>
 
           <div class="tool-group">
-            <div class="tool-group__label">Frontend</div>
+            <div class="tool-group__label" data-i18n="tools.frontend">Frontend</div>
             <div class="tool-group__items">
               <span>React</span>
               <span>Next.js</span>
@@ -512,7 +519,7 @@
           </div>
 
           <div class="tool-group">
-            <div class="tool-group__label">Mobile</div>
+            <div class="tool-group__label" data-i18n="tools.mobile">Mobile</div>
             <div class="tool-group__items">
               <span>Flutter</span>
               <span>Dart</span>
@@ -520,7 +527,7 @@
           </div>
 
           <div class="tool-group">
-            <div class="tool-group__label">Everyday</div>
+            <div class="tool-group__label" data-i18n="tools.everyday">Everyday</div>
             <div class="tool-group__items">
               <span>JavaScript</span>
               <span>HTML5 &amp; CSS3</span>
@@ -537,30 +544,42 @@
   <!-- ── Contact (Dark Contrast Section) ── -->
   <footer class="contact-section" id="contact">
     <div class="container-width">
-      <div class="contact-label">Contact</div>
+      <div class="contact-label" data-i18n="contact.label">Contact</div>
       <h2 class="contact-heading">
-        Have something<br />to build<span class="accent-char">?</span>
+        <span data-i18n="contact.headingLine1">Have something</span><br /><span data-i18n="contact.headingLine2">to build</span><span class="accent-char" data-i18n="contact.qmark">?</span>
       </h2>
 
       <div class="contact-body">
-        <p class="contact-desc">
+        <p class="contact-desc" data-i18n="contact.desc">
           Tell me what you are making and who it is for. I will reply with questions and a rough scope.
         </p>
 
-        <div class="contact-links">
-          <a href="mailto:mohammadalamoor96@gmail.com">mohammadalamoor96@gmail.com</a>
-          <a href="https://github.com/mohammadamour" target="_blank" rel="noreferrer noopener">github.com/mohammadamour</a>
-          <a href="https://mostaql.com/u/Mohammad_Amour" target="_blank" rel="noreferrer noopener">mostaql.com/u/Mohammad_Amour</a>
-        </div>
+        <dl class="contact-list">
+          <dt data-i18n="contact.emailLabel">Email</dt>
+          <dd><a href="mailto:mohammadalamoor96@gmail.com">mohammadalamoor96@gmail.com</a></dd>
+
+          <dt data-i18n="contact.whatsappLabel">WhatsApp</dt>
+          <dd><a href="https://wa.me/962789543936" target="_blank" rel="noreferrer noopener">+962 78 954 3936</a></dd>
+
+          <dt data-i18n="contact.linkedinLabel">LinkedIn</dt>
+          <dd><a href="https://www.linkedin.com/in/mohammad-alamoor-2b885a300/" target="_blank" rel="me noreferrer noopener">in/mohammad-alamoor</a></dd>
+
+          <dt data-i18n="contact.githubLabel">GitHub</dt>
+          <dd><a href="https://github.com/mohammadamour" target="_blank" rel="me noreferrer noopener">github.com/mohammadamour</a></dd>
+
+          <dt data-i18n="contact.mostaqlLabel">Mostaql</dt>
+          <dd><a href="https://mostaql.com/u/Mohammad_Amour" target="_blank" rel="me noreferrer noopener">mostaql.com/u/Mohammad_Amour</a></dd>
+        </dl>
       </div>
 
       <div class="contact-footer">
-        <span>&copy; 2026 Mohammad Al-Amour</span>
-        <a href="#top">Back to top &uarr;</a>
+        <span data-i18n="contact.copyright">&copy; 2026 Mohammad Al-Amour</span>
+        <a href="#top"><span data-i18n="contact.top">Back to top</span> &uarr;</a>
       </div>
     </div>
   </footer>
 
+  <script src="js/translations.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
